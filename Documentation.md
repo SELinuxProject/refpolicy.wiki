@@ -1,7 +1,7 @@
 Documentation is one of the primary goals of Reference Policy. The
 [[GettingStarted]] guide has more
 information on writing Reference Policy modules. There is also
-[interface documentation](http://oss.tresys.com/docs/refpolicy/api) generated from the policy
+interface documentation generated from the policy
 source.
 
 For an in-depth discussion of Reference Policy concepts, see the

@@ -6,10 +6,7 @@ and used as the basis for creating other policies. Reference Policy was
 originally based on the NSA example policy, but aims to accomplish many
 additional goals.
 
-Reference Policy is under active development, with support and
-development staff from [Tresys
-Technology](http://www.tresys.com/). The current release is
-available from the
+The current release of Reference Policy is available from the
 [[DownloadRelease]] page. The
 [[status|Status]] page has more details on what is included in the current release.
 

@@ -198,7 +198,7 @@ policy package that has the policy headers.
 $ cp /usr/share/doc/refpolicy-20060307/Makefile.example ~/policy/Makefile
 ```
 
-Alternatively, this can be copied [from the Reference Policy source](https://github.com/TresysTechnology/refpolicy/blob/master/doc/Makefile.example), from
+Alternatively, this can be copied [from the Reference Policy source](https://github.com/SELinuxProject/refpolicy/blob/master/doc/Makefile.example), from
 the doc directory. The Makefile is not required, but will simplify the
 process.
 
