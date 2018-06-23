@@ -1,4 +1,4 @@
-#Reference Policy Style Guide
+# Reference Policy Style Guide
 
 All modules in Reference Policy should follow the following style
 guidelines.
@@ -104,7 +104,7 @@ following manner:
 If there is an interface which provides unconfined access to a module's
 resource, it should be the last interface in the file.
 
-##**Modulename.fc** files
+## **Modulename.fc** files
 
 The file context entries should be sorted in the following manner:
 

@@ -1,10 +1,10 @@
-#Getting Started with Reference Policy
+# Getting Started with Reference Policy
 
 This guide will walk you through the basics of creating a new reference
 policy module. This will also serve as an introduction to the basic
 concepts and philosophy of refpolicy.
 
-##Creating A Module
+## Creating A Module
 
 Modules are the principal organizing component in refpolicy. A module
 contains the policy for an application or related group of applications,
@@ -175,7 +175,7 @@ must explicitly list the type and attributes used by this interface. If
 object classes of a userland object manager are used, the class and the
 permissions used by the interface must also be listed.
 
-##Compiling Modules
+## Compiling Modules
 
 Two methods of building modules are supported, headers and complete
 source. Current systems, that is Fedora Core 5 or newer, which support loadable
@@ -184,7 +184,7 @@ source for building modules is only needed if loadable modules are not
 supported on the system or when doing other modifications to the base
 policy. Generally this is only suggested for experts.
 
-##Building Using Policy Headers
+## Building Using Policy Headers
 
 When building a loadable policy module, the three module source files
 need not be in a specific directory. A development directory in the

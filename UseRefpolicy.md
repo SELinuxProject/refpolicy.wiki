@@ -1,4 +1,4 @@
-#Switching to Reference Policy
+# Switching to Reference Policy
 
 Reference Policy is used as the basis of Red Hat Enterprise Linux,
 Fedora, Gentoo, Debian, and Ubuntu distribution policies. If you are
@@ -7,7 +7,7 @@ using the distribution's policy as those policies have
 distribution-specific configurations. This guide will walk you through
 switching to the Reference Policy on a generic Red Hat/Fedora system.
 
-##Download and unpack the policy
+## Download and unpack the policy
 
 The policy is available from the
 [[DownloadRelease]] page.
@@ -21,7 +21,7 @@ the install-src make target to install the policy sources.
 # make install-src
 ```
 
-##Configure the policy
+## Configure the policy
 
 The policy source is found in the /etc/selinux/refpolicy/src/policy/
 directory.
@@ -105,7 +105,7 @@ MCS_CATS=256
 QUIET=n
 ```
 
-##Install the policy
+## Install the policy
 
 Next, install the policy, application configuration files, and file
 contexts.
@@ -114,7 +114,7 @@ contexts.
 # make install
 ```
 
-##Change SELinux Configuration
+## Change SELinux Configuration
 
 Modify the /etc/selinux/config file, and set SELINUXTYPE to refpolicy.
 It should look similar to this:
@@ -132,7 +132,7 @@ SELINUX=enforcing
 SELINUXTYPE=refpolicy
 ```
 
-##Restart and Relabel
+## Restart and Relabel
 
 The system needs to be restarted with the new policy, and relabeled on
 booting, to finalize the switch.

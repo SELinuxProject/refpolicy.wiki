@@ -1,4 +1,4 @@
-#Contributing
+# Contributing
 
 If you are interested in working on Reference Policy, feel free to
 contact the developers on the [Reference Policy mailing
@@ -33,7 +33,7 @@ When submitting patches, there are a few things to keep in mind:
     but it is for discussion, [PATCH v2], [PATCH v3] etc. are often seen
     when you are sending an update to what you have previously sent.
 
-##How To Create A Patch Set
+## How To Create A Patch Set
 
 -   A patch should make one logical change. Don't make multiple,
     disjoint changes to different modules in a single patch.

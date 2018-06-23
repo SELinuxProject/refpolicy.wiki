@@ -1,4 +1,4 @@
-#SELinux Reference Policy Project Overview
+# SELinux Reference Policy Project Overview
 
 The SELinux Reference Policy project (refpolicy) is a complete SELinux
 policy that can be used as the system policy for a variety of systems
@@ -19,7 +19,7 @@ For an in-depth discussion of Reference Policy concepts, see the
 [paper](http://selinuxsymposium.org/2006/papers/05-refpol.pdf) published
 at the 2006 [SELinux Symposium](http://selinuxsymposium.org).
 
-#Project Goals
+# Project Goals
 
 Security is the reason for existence for SELinux policies and must,
 therefore, always be the first priority. The common view of security as
