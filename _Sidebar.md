@@ -6,7 +6,6 @@
  * [[ObjectClassesPerms]]
  * [[StyleGuide]]
  * [[InterfaceNaming]]
-* [[Status]]
 * [[DownloadRelease]]
 * [[RepositoryCheckout]]
 * [[HowToContribute]]

@@ -7,8 +7,7 @@ originally based on the NSA example policy, but aims to accomplish many
 additional goals.
 
 The current release of Reference Policy is available from the
-[[DownloadRelease]] page. The
-[[status|Status]] page has more details on what is included in the current release.
+[[DownloadRelease]] page.
 
 The project is always looking for policy developers interested in
 contributing. See the

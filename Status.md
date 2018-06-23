@@ -1,1 +1,0 @@
-**Current release: 2.20140311**
