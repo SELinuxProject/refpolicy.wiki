@@ -1,8 +1,9 @@
 # Contributing
 
 If you are interested in working on Reference Policy, feel free to
-contact the developers on the [Reference Policy mailing
-list](http://oss.tresys.com/mailman/listinfo/refpolicy). All public
+contact the developers on the Reference Policy mailing
+list. To join the mail list, send a plaintext email to majordomo@vger.kernel.org
+containing "subscribe selinux-refpolicy" in the body. All public
 development related discussion happens on this mailing list. The IRC
 channel, \#selinux on irc.freenode.net, is also appropriate for
 development discussions.
@@ -49,15 +50,3 @@ When submitting patches, there are a few things to keep in mind:
     [PATCH 0/4]
 -   A link to a git repo from which the set can be pulled is preferred
     if the patch set is very large.
--   **Do not include contrib commits in the main repository.** This will
-    prevent your patch from applying. These commits look like this:
-
-    ``` {.wiki}
-    diff --git a/policy/modules/contrib b/policy/modules/contrib
-    index df9652e..6c192c7 160000
-    --- a/policy/modules/contrib
-    +++ b/policy/modules/contrib
-    @@ -1 +1 @@
-    -Subproject commit df9652e0b0c3e2a7649d16aafd974621e702a222
-    +Subproject commit 6c192c747802a866038f470f8f60d5d664507a4f
-    ```
