@@ -8,13 +8,12 @@ development related discussion happens on this mailing list. The IRC
 channel, \#selinux on irc.freenode.net, is also appropriate for
 development discussions.
 
-Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list.
+Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list. Pull requests on GitHub are preferred.  **Do not increase the version numbers in the policy\_module() lines**.
 
-## Patches
+## Patches via Mail List
 
 When submitting patches, there are a few things to keep in mind:
 
--   Submit patches to the Reference Policy mailing list.
 -   **Do not increase the version numbers in the policy\_module()
     lines**. These may be different by the time your patch is merged,
     and this will cause headaches for merging the patch. The policy
@@ -34,7 +33,7 @@ When submitting patches, there are a few things to keep in mind:
     but it is for discussion, [PATCH v2], [PATCH v3] etc. are often seen
     when you are sending an update to what you have previously sent.
 
-## How To Create A Patch Set
+## How To Create A Patch Set for the Mail List
 
 -   A patch should make one logical change. Don't make multiple,
     disjoint changes to different modules in a single patch.
