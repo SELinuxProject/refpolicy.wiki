@@ -40,6 +40,8 @@ When submitting patches, there are a few things to keep in mind:
 -   A given patch should not break anything, even if later patches fix
     the problems that it causes. The tree should still compile after
     each patch is applied. (This makes "git bisect" work correctly.)
+-   Include a Signed-off-by: Your Name <youremail@domain.com> in your
+    commit messages.  "git commit -s" is one way to easily add it.
 -   Patches should be relative to HEAD of the git master branch.
 -   Make patches relative to the top of the policy source tree (the
     directory where the Makefile and build.conf are). This is
