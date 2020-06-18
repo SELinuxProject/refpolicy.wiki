@@ -84,3 +84,8 @@ provide:
     requiring destructive changes to the policy. It is possible to
     compile an MLS and non-MLS policy from the same policy files by
     switching a configuration option.
+
+## Contributing
+If you'd like to contribute, please see [[HowToContribute]].
+
+[![Build Status](https://travis-ci.org/SELinuxProject/refpolicy.svg?branch=master)](https://travis-ci.org/SELinuxProject/refpolicy)
