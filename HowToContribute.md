@@ -10,6 +10,8 @@ development discussions.
 
 Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list. Pull requests on GitHub are preferred.  **Do not increase the version numbers in the policy\_module() lines**.
 
+[![Build Status](https://travis-ci.org/SELinuxProject/refpolicy.svg?branch=master)](https://travis-ci.org/SELinuxProject/refpolicy)
+
 ## Patches via Mail List
 
 When submitting patches, there are a few things to keep in mind:
