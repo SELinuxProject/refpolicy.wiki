@@ -13,8 +13,7 @@ Reference Policy changes should be submitted by pull requests on GitHub or by se
 [![Build Status](https://travis-ci.org/SELinuxProject/refpolicy.svg?branch=master)](https://travis-ci.org/SELinuxProject/refpolicy)
 
 ## Developers Certificate of Origin
-Each patch should include a Signed-off-by certifying that you wrote the patch or are otherwise authorized to contribute it as open source.
-You must use your real name (sorry, no pseudonyms or anonymous contributions.)
+Each patch is required to include a Signed-off-by certifying that you wrote the patch or are otherwise authorized to contribute it as open source. You must use your real name (sorry, no pseudonyms or anonymous contributions.)
 
 https://developercertificate.org
 ```
