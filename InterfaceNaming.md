@@ -20,20 +20,24 @@ sock\_file, fifo\_file, blk\_file, chr\_file).
 * getattr: Get the attributes of an object, such as stat().
 * setattr: Set the attributes of an object, such as chmod().
 * read: Read an object.
+* mmap_read: Memory map an object as read-only.
 * append: Append only to an object.
 * write: Write an object. (append is implied)
 * rw: Read and write an object.
+* mmap_rw: Memory map an object as read-write.
 * create: Create an object.
 * delete: Delete an object.
 * manage: Create, read, write, and delete an object.
+* mmap_manage: Create and delete an object and memory map an object as read-write.
 * relabelfrom: Relabel from the object's type
 * relabelto: Relabel to the object's type
 * relabel: Relabel to and from the object's type
 * exec: Execute a file in the caller's domain (no domain transition; file object class only).
+* mmap_exec: Memory map a file as read-only and executable
 
 ### Predicates
 
-The predicate is usually derived on the object's type, such as smbd_tmp_files
+The predicate is usually derived on the object's type, such as smbd_tmp_files. In general they should also be plural (tmp_file**s**, not tmp_file), since the policy normally can't enforce a label existing on single objects.
 
 ## Common Directory Interface Elements
 
@@ -49,7 +53,7 @@ The predicate is usually derived on the object's type, such as smbd_tmp_files
 
 ### Predicates
 
-The predicate is usually derived on the object's type, such as smbd_tmp_dirs
+The predicate is usually derived on the object's type, such as smbd_tmp_dirs. In general they should also be plural (tmp_dir**s**, not tmp_dir), since the policy normally can't enforce a label existing on single objects.
 
 ## Common Process Interface Elements
 
@@ -88,8 +92,8 @@ domain, e.g., smbd or nmbd.
 ### Predicates
 
 * if: Network interfaces
-* node: Network nodes
-* port: Network ports
+* nodes: Network nodes
+* ports: Network ports
 * packets: Network packets
 
 ## Common Filesystem Interface Elements
