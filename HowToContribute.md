@@ -5,10 +5,10 @@ contact the developers on the Reference Policy mailing
 list. To join the mail list, send a plaintext email to majordomo@vger.kernel.org
 containing "subscribe selinux-refpolicy" in the body. All public
 development related discussion happens on this mailing list. The IRC
-channel, \#selinux on irc.freenode.net, is also appropriate for
+channel, \#selinux on irc.libera.chat, is also appropriate for
 development discussions.
 
-Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list. Pull requests on GitHub are preferred.  **Do not increase the version numbers in the policy\_module() lines**.
+Reference Policy changes should be submitted by pull requests on GitHub or by sending patches to the mail list. Pull requests on GitHub are preferred.  
 
 ## Developers Certificate of Origin
 Each patch is required to include a Signed-off-by certifying that you wrote the patch or are otherwise authorized to contribute it as open source. You must use your real name (sorry, no pseudonyms or anonymous contributions.)
@@ -58,11 +58,6 @@ By making a contribution to this project, I certify that:
 
 When submitting patches, there are a few things to keep in mind:
 
--   **Do not increase the version numbers in the policy\_module()
-    lines**. These may be different by the time your patch is merged,
-    and this will cause headaches for merging the patch. The policy
-    version will be increased when the patch is committed to the
-    Reference Policy master branch.
 -   It is strongly preferred (but not required) that patches be created
     by "git format-patch -n -s" **and** sent via "git send-email". This
     will ensure the patch can be directly imported into the repository,
