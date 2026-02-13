@@ -37,12 +37,9 @@ should be organized in the following matter:
 
 1.  self rules, starting with capability and process object classes
 2.  rules whose object is owned by this module (raw allow rules and
-    policy pattern), sorted by object type
-3.  calls to kernel layer modules, sorted in alphabetical order
-    (exception: kernel module is first)
-4.  calls to system layer modules, sorted in alphabetical order
-5.  calls to all other modules, sorted in alphabetical order
-6.  blocks, whose contents are sorted as above,
+    policy patterns), sorted by object type
+3.  calls to other modules, sorted in alphabetical order
+4.  blocks, whose contents are sorted as above,
     1.  build option blocks, sorted by build option name (e.g.,
         distro\_redhat)
     2.  conditional policy blocks, sorted by Boolean name
@@ -51,7 +48,7 @@ should be organized in the following matter:
         called
 
 Note: A module can call its own interfaces. It is preferred that an
-interface not be created for internal-only use unless its a complicated
+interface not be created for internal-only use unless it's a complicated
 concept that is being abstracted.
 
 #### Unconfined access rules
