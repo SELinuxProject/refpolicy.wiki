@@ -1,11 +1,4 @@
+# Index
+
 * [[Home]]
-* [[Documentation]]
- * [[GettingStarted]]
- * [[UseRefpolicy]]
- * [[RoleCreation]]
- * [[ObjectClassesPerms]]
- * [[StyleGuide]]
- * [[InterfaceNaming]]
-* [[DownloadRelease]]
-* [[RepositoryCheckout]]
-* [[HowToContribute]]
+* [Archival Releases](DownloadRelease)

@@ -1,11 +1,12 @@
-Download a Reference Policy Release
-===================================
+# Archival Reference Policy Releases
 
-# This is an archival page for releases prior to 2.20180701.  Please see the [releases section](https://github.com/SELinuxProject/refpolicy/releases) for current release information.
+This is an archival page for releases prior to 2.20180701.  Please see the
+[releases section](https://github.com/SELinuxProject/refpolicy/releases) for
+current release information.
 
 ---
 
-# Previous Releases
+## Previous Releases
 
 | **File** | **SHA256SUM** |
 | --- | --- |
